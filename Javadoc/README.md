@@ -1,4 +1,4 @@
-# Invasores 🚀👾
+# Invasores
 
 Videojuego de escritorio hecho en **Java Swing**. El jugador maneja una nave
 por un escenario negro y tiene que esquivar a dos invasores que se mueven
@@ -46,8 +46,8 @@ java -cp target/classes JuegoInvasores
 Los personajes buscan sus imágenes en una carpeta `imagenes/` en la raíz del
 proyecto:
 
-- `imagenes/jugador.png` → nave del jugador
-- `imagenes/enemigo.png` → enemigos
+- `imagenes/jugador.png`: nave del jugador
+- `imagenes/enemigo.png`: enemigos
 
 Si no existen, el juego funciona igual y muestra los emojis 🚀 y 👾 en su lugar.
 
